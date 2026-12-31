@@ -225,3 +225,6 @@ __marimo__/
 data/raw/
 *.parquet
 *.tar
+
+buoi_08/raw/
+buoi_08/outputs_m1_v1/
